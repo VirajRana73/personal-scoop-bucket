@@ -1,19 +1,19 @@
 {
-    "version": "2.4.2512",
+    "version": "2.4.2539",
     "description": "Suwayomi Server Preview",
     "homepage": "https://github.com/Suwayomi/Suwayomi-Server-preview",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/Suwayomi/Suwayomi-Server-preview/releases/download/v2.4.2512/Suwayomi-Server-v2.4.2512-windows-x64.zip",
+                "https://github.com/Suwayomi/Suwayomi-Server-preview/releases/download/v2.4.2539/Suwayomi-Server-v2.4.2539-windows-x64.zip",
                 "https://raw.githubusercontent.com/Suwayomi/Suwayomi-Server/refs/heads/master/server/src/main/resources/icon/faviconlogo.ico"
             ],
             "hash": [
-                "f389bd2d6193f3f066be2b1df7213dc11a919de8a47f31795097f0a95a20f37e",
+                "33883e79b905ffaaa51dc49f26580b865777d2265f46bc77c48205646bdbaf30",
                 "3E5B32450BC8659F41B5DA5B85A246D8E500EA5B93C917ABB8032E6F80068550"
             ],
-            "extract_dir": "Suwayomi-Server-v2.4.2512-windows-x64"
+            "extract_dir": "Suwayomi-Server-v2.4.2539-windows-x64"
         }
     },
     "shortcuts": [
